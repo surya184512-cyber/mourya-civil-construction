@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mourya Civil Construction</title>
+<meta name="description" content="Mourya Civil Construction provides residential construction, commercial construction, renovation and civil contracting services in Nalasopara East, Vasai, Virar and Palghar, Maharashtra.">
+
+<meta name="keywords" content="Civil Contractor Nalasopara, Construction Company Nalasopara East, House Construction Vasai, Building Contractor Virar">
+
+<meta name="author" content="Mourya Civil Construction">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>MOURYA CIVIL CONSTRUCTION</h1>
+        <p>Building Your Dreams</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home -->
+    <section id="home">
+        <h2>Welcome to Mourya Civil Construction</h2>
+        <p>We Build Your Dreams With Quality and Trust.</p>
+        <a href="#contact">
+            <button type="button">Contact Us</button>
+        </a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Mourya Civil Construction</h2>
+
+        <p>
+            Mourya Civil Construction provides
+            residential, commercial, renovation
+            and all types of civil construction services.
+
+            We focus on quality work, customer
+            satisfaction and professional service.
+        </p>
+    </section>
+
+    <!-- Construction Gallery -->
+   <section class="gallery-section" id="gallery">
+  <h2>Our Construction Gallery</h2>
+  <p>Our Quality Work & Projects</p>
+
+  <div class="gallery-categories">
+
+  <div class="category-card" onclick="openGallery('residential')">
+    <img src="./house.jpg" alt="Residential Construction">
+    <h3>Residential Construction</h3>
+  </div>
+
+  <div class="category-card" onclick="openGallery('commercial')">
+    <img src="./building.jpg" alt="Commercial Construction">
+    <h3>Commercial Construction</h3>
+  </div>
+
+  <div class="category-card" onclick="openGallery('interior')">
+    <img src="./interior.jpg" alt="Interior Work">
+    <h3>Interior Work</h3>
+  </div>
+
+  <div class="category-card" onclick="openGallery('renovation')">
+    <img src="./renovation.jpg" alt="Renovation Work">
+    <h3>Renovation Work</h3>
+  </div>
+
+</div>
+
+</section>
+
+<!-- Related Gallery -->
+<section id="relatedGallery" class="related-gallery">
+
+  <button class="back-btn" onclick="closeGallery()">
+    ← Back to Gallery
+  </button>
+
+  <h2 id="galleryTitle">Project Photos</h2>
+
+  <div id="galleryPhotos" class="gallery-photos"></div>
+
+</section>
+
+
+<!-- Full Image Preview -->
+<div id="imageModal" class="image-modal">
+
+    <span class="close-modal" onclick="closeImage()">
+        &times;
+    </span>
+
+    <img id="modalImage" src="" alt="Project Photo">
+
+</div>
+
+
+
+    <!-- Services -->
+   
+<!-- OUR SERVICES -->
+<section id="services">
+
+  <h2>Our Services</h2>
+  <p>We provide all types of construction services.</p>
+
+  <div class="service-container">
+
+    <div class="service-card"
+         onclick="showService('residential')">
+      <h3>🏠 Residential Construction</h3>
+      <p>Complete home construction services.</p>
+    </div>
+
+    <div class="service-card"
+         onclick="showService('commercial')">
+      <h3>🏢 Commercial Construction</h3>
+      <p>Professional commercial building work.</p>
+    </div>
+
+    <div class="service-card"
+         onclick="showService('renovation')">
+      <h3>🔨 Renovation Work</h3>
+      <p>Home and building renovation services.</p>
+    </div>
+
+    <div class="service-card"
+         onclick="showService('civil')">
+      <h3>🏗️ Civil Contracting</h3>
+      <p>All types of civil construction work.</p>
+    </div>
+
+  </div>
+
+  <!-- SERVICE DETAILS -->
+
+  <div id="serviceDetails" class="service-details">
+
+    <button onclick="closeService()" class="back-btn">
+      ← Back to Services
+    </button>
+
+    <h2 id="serviceTitle"></h2>
+
+    <p id="serviceDescription"></p>
+
+    <h3>What We Provide</h3>
+
+    <ul id="serviceList"></ul>
+
+  </div>
+
+</section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2>OUR PROJECTS</h2>
+
+        <p class="section-subtitle">
+            Our Work. Our Quality. Our Commitment.
+        </p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"
+                    alt="Modern Residential Building"
+                    loading="lazy">
+
+                <div class="project-info">
+                    <h3>Residential Project</h3>
+                    <p>Modern Home Construction</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"
+                    alt="Commercial Building"
+                    loading="lazy">
+
+                <div class="project-info">
+                    <h3>Commercial Project</h3>
+                    <p>Commercial Building Work</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800"
+                    alt="Construction Site"
+                    loading="lazy">
+
+                <div class="project-info">
+                    <h3>Construction Site</h3>
+                    <p>Building Development Work</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p class="section-subtitle">
+            Tell us about your construction project.
+        </p>
+
+        <form id="contactForm" class="contact-form">
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Your Phone Number"
+                required>
+
+            <select id="serviceType" required>
+                <option value="">Select a Service</option>
+                <option>Residential Construction</option>
+                <option>Commercial Construction</option>
+                <option>Renovation Work</option>
+                <option>Civil Contracting</option>
+            </select>
+
+            <textarea
+                id="projectDetails"
+                placeholder="Tell us about your project"
+                rows="5"
+                required></textarea>
+
+            <button type="submit">
+                Send Enquiry on WhatsApp
+            </button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Mourya Civil Construction</p>
+        <p>Building Your Dreams With Quality and Trust.</p>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a
+        href="https://wa.me/919324560510?text=Hello%20Mourya%20Civil%20Construction,%20I%20need%20an%20enquiry."
+        class="whatsapp-button"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        WhatsApp Enquiry
+
+    </a>
+<script src="./script.js" defer></script>
+</body>
+</html>

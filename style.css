@@ -1,0 +1,649 @@
+
+/* =====================================
+   MOURYA CONSTRUCTION WEBSITE
+   COMPLETE CSS - BLACK & GOLD THEME
+===================================== */
+
+/* ===== BASIC SETTINGS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background: #080808;
+    padding: 25px 5%;
+    text-align: center;
+    border-bottom: 2px solid 	#87CEFA;
+}
+
+header h1 {
+    color: #377bd4;
+    font-size: 35px;
+    letter-spacing: 5px;
+}
+
+header p {
+    color: #ccc;
+    margin-top: 5px;
+}
+
+/* ===== NAVIGATION ===== */
+
+nav {
+    background: #171717;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #333;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3785d4;
+}
+
+/* ===== HERO SECTION ===== */
+
+#home {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.75),
+            rgba(0,0,0,0.85)
+        ),
+        url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5");
+
+    background-size: cover;
+    background-position: center;
+}
+
+#home h2 {
+    color: #37a2d4;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* ===== BUTTONS ===== */
+
+button {
+    background: #376ed4;
+    color: #111;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+/* ===== ALL SECTIONS ===== */
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #3780d4;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #ccc;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: #bbb;
+    margin-bottom: 35px;
+}
+
+/* ===== ABOUT SECTION ===== */
+
+#about {
+    background: #111;
+}
+
+/* =====================================
+   CONSTRUCTION GALLERY
+===================================== */
+
+/* MAIN GALLERY */
+
+.gallery-section {
+    background: #171717;
+    color: white;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    color: #2b69e5;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.gallery-categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* CATEGORY CARDS */
+
+.category-card {
+    background: #242424;
+    border: 1px solid #444;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    border-color: 	#87CEFA;
+    box-shadow: 0 5px 20px rgba(229,181,43,0.25);
+}
+
+.category-card img {
+    width: 100%;
+    height: 275px;
+    display: block;
+    object-fit: cover;
+}
+
+.category-card h3 {
+    color: 	#87CEFA;
+    padding: 18px 8px;
+}
+
+/* =====================================
+   RELATED GALLERY
+===================================== */
+
+.related-gallery {
+    display: none;
+    background: #171717;
+    color: white;
+    padding: 50px 5%;
+    min-height: 400px;
+    text-align: center;
+}
+
+.related-gallery h2 {
+    color: 	#87CEFA;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+    background: 	#87CEFA;
+    color: #111;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.back-btn:hover {
+    background: white;
+}
+
+/* MULTIPLE PHOTO GRID */
+
+.gallery-photos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.gallery-photos img {
+    width: 100%;
+    height: 260px;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #444;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.gallery-photos img:hover {
+    transform: scale(1.03);
+    border-color: 	#87CEFA;
+    box-shadow: 0 5px 20px rgba(229,181,43,0.2);
+}
+
+/* FULL SCREEN IMAGE PREVIEW */
+
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-modal img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+/* =====================================
+   LOCATION SECTION
+===================================== */
+
+#location {
+    background: #111;
+}
+
+#location h3 {
+    color: 	#87CEFA;
+    margin-top: 20px;
+}
+
+/* =====================================
+   SERVICES SECTION
+===================================== */
+
+#services {
+    background: #1b1b1b;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+/* SERVICE CARDS */
+
+.service-card {
+    background: #222;
+    padding: 30px 20px;
+    border: 1px solid #444;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: 	#87CEFA;
+    box-shadow: 0 8px 25px rgba(212,175,55,0.2);
+}
+
+.service-card h3 {
+    color: 	#87CEFA;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* SERVICE DETAILS */
+
+.service-details {
+    display: none;
+    background: #222;
+    border: 1px solid 	#87CEFA;
+    border-radius: 15px;
+    padding: 35px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.service-details h2 {
+    color: 	#87CEFA;
+    text-align: center;
+}
+
+.service-details h3 {
+    color: 	#87CEFA;
+    margin-top: 25px;
+}
+
+.service-details p {
+    color: #ddd;
+    text-align: center;
+}
+
+.service-details ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.service-details ul li {
+    color: white;
+    padding: 12px;
+    border-bottom: 1px solid #444;
+}
+
+.service-details ul li::before {
+    content: "✓";
+    color: 	#87CEFA;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* =====================================
+   PROJECTS SECTION
+===================================== */
+
+#projects {
+    background: #111;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.project-card {
+    background: #222;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: 	#87CEFA;
+}
+
+.project-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 22px;
+    text-align: left;
+}
+
+.project-info h3 {
+    color: 	#87CEFA;
+    margin-bottom: 8px;
+}
+
+.project-info p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+#contact {
+    background: #1b1b1b;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid 	#87CEFA;
+    border-radius: 6px;
+    background: #222;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid 	#87CEFA;
+}
+
+.contact-form button {
+    padding: 14px;
+    background: 	#87CEFA;
+    color: #000;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* =====================================
+   WHATSAPP BUTTON
+===================================== */
+
+.whatsapp-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #25D366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+    background: #128C7E;
+    transform: translateY(-4px);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 25px;
+    border-top: 2px solid 	#87CEFA;
+    color: 	#87CEFA;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .gallery-categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-photos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 7px;
+        font-size: 13px;
+    }
+
+    #home {
+        min-height: 400px;
+    }
+
+    #home h2 {
+        font-size: 28px;
+    }
+
+    #home p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .gallery-section {
+        padding: 40px 15px;
+    }
+
+    .gallery-categories {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .category-card img {
+        height: 230px;
+    }
+
+    .gallery-photos {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-photos img {
+        height: 250px;
+    }
+
+    .gallery-section h2,
+    .related-gallery h2 {
+        font-size: 28px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-details {
+        padding: 20px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card img {
+        height: 220px;
+    }
+
+    .whatsapp-button {
+        right: 12px;
+        bottom: 12px;
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+}
